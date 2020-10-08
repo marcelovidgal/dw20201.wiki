@@ -1,4 +1,4 @@
-# Teste Wiki
+#  Tutorial RESTful Service
 
 ## Iniciando projeto com Spring Initializr..
 * Criação do projeto pelo Spring Initializr.
