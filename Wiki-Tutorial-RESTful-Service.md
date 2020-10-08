@@ -50,7 +50,9 @@
 
 ## Executando o projeto.
 * Utilizando o Maven, foi utilizado o comando abaixo para build no arquivo JAR:
+
 ![](https://github.com/matheusadler-uema/dw20201/blob/matheus/img-wiki/7.png?raw=true)
+
 * Em seguida, executou-se o arquivo JAR:
 
 ![](https://github.com/matheusadler-uema/dw20201/blob/matheus/img-wiki/8.png?raw=true)
